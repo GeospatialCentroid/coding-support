@@ -83,7 +83,7 @@ This makes information more accessible to a wider audience.
 ---
 
 # Popular Data Visualization Resources
-- [Data Visualization Toolkit](https://www.gcinassessment.org/data-visualization-toolkit)
+- [Data Visualization Toolkit](https://www.gcinassessment.org/drive-innovation/data-visualization-toolkit)
 - [Gapminder Materials](https://www.gapminder.org/teaching/materials/)
 
 ## 📚 Learning & Theory
